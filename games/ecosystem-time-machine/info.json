@@ -1,0 +1,14 @@
+{
+  "title": "Ecosystem Time Machine",
+  "subject": "Life Systems",
+  "grades": [
+    6,
+    7,
+    8
+  ],
+  "lesson": 8,
+  "topic": "Ecological Succession",
+  "description": "Build a living ecosystem, advance time, and respond to changing conditions in six landscapes.",
+  "details": "6 landscapes · 24 organism field guides · Animated simulation",
+  "thumbnail": "assets/habitat.svg"
+}
